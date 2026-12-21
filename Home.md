@@ -23,9 +23,9 @@ Welcome to the **FlowLedger** user handbook. FlowLedger is a fast, 100% offline 
 | 5 | **[Subscriptions & Recurring Bills](Subscriptions)** | Setting up `Remind & confirm` vs `Auto-log` rules, understanding normalized monthly burn and 12-month projections, logging early, and pausing rules |
 | 6 | **[Sources & Categories](Sources-and-Categories)** | Managing smart auto-fill defaults, renaming merchants across history, merging duplicate sources, archiving/cleaning unused sources, and setting category monthly targets |
 | 7 | **[Analytics & Budgets](Analytics-and-Budgets)** | Reading Cash-Flow Health pacing diagnostics, trajectory charts (`Scale: Auto` vs `Cap`), distribution rings, inline budget editing, top sources, and day/time spending rhythm |
-| 8 | **[Import, Export & Backup](Import-Export-and-Backup)** | Exporting filtered CSV / Excel / A4 PDF statements, bulk importing bank CSV/XLSX files with column mapping, full JSON backups (`Merge` vs `Replace`), and automatic cloud-safe mirrors |
+| 8 | **[Import, Export & Backup](Import-Export-and-Backup)** | Exporting filtered CSV / Excel / A4 PDF statements via Windows Save As dialog, bulk importing bank CSV/XLSX files, full multi-format backups (Vault Folder / `.db` / `.json`) & restore, and automatic cloud-safe mirrors |
 | 9 | **[AI & Agents Integration](AI-and-Agents)** | Connecting **Antigravity**, **Claude Code**, or **Hermes** via stdio MCP or the Bearer-protected local HTTP bridge (`127.0.0.1:7420`), deletion approval guardrails, and 1-click Undo |
-| 10 | **[Settings, Customization & Shortcuts](Settings-and-Shortcuts)** | Moving your storage folder (Google Drive / OneDrive / Dropbox), managing custom cards, themes, density, UI Zoom (`75%–150%`), in-app SHA-256 updates, and the full keyboard shortcut sheet |
+| 10 | **[Settings, Customization & Shortcuts](Settings-and-Shortcuts)** | Non-destructive multi-vault storage folder switching (Google Drive / OneDrive / Proton Drive / Dropbox), custom cards, themes, density, UI Zoom (`75%–150%`), in-app SHA-256 updates, and the full keyboard shortcut sheet |
 | 11 | **[Troubleshooting & FAQ](Troubleshooting-and-FAQ)** | Quick answers on bill settlements, partial payments, multi-PC cloud sync, recovering `pre_restore_backup_*.db`, resetting UI zoom, and port `7420` / Bearer token issues |
 
 ---
@@ -35,7 +35,7 @@ Welcome to the **FlowLedger** user handbook. FlowLedger is a fast, 100% offline 
 - **I want to log expenses faster** → [Quick-Add Inline Math](Dashboard-and-Ledger#inline-math-calculator-in-the-amount-field) · [`Ctrl+K` Quick-Log](Dashboard-and-Ledger#3-command-palette-quick-log-ctrlk) · [All Keyboard Shortcuts](Settings-and-Shortcuts#5-complete-keyboard-shortcuts-reference)
 - **I want to pay off a credit card or Pay Later bill** → [Paying Off a Card Bill](Credit-Cards-and-Pay-Later#b-paying-off-a-card-bill-full-or-partial) · [Recording a Card Refund](Credit-Cards-and-Pay-Later#c-recording-a-credit-card-or-pay-later-refund)
 - **I want to edit or clean up existing entries** → [Double-Click & Right-Click Cell Editing](Dashboard-and-Ledger#5-editing-transactions-double-click--cell-aware-right-click) · [Bulk Selection](Dashboard-and-Ledger#6-on-demand-bulk-selection--batch-actions) · [Merging Duplicate Sources](Sources-and-Categories#merging-duplicate-sources)
-- **I want to move my data to Google Drive / OneDrive** → [Moving Your Storage Folder](Settings-and-Shortcuts#1-moving-your-storage-folder-cloud-sync-ready) · [Cloud-Safe Mirrors](Import-Export-and-Backup#4-automatic-live-cloud-safe-mirrors)
+- **I want to switch or sync my vault folder** → [Switching Your Storage Folder](Settings-and-Shortcuts#1-switching-your-storage-folder-multi-vault--cloud-sync-ready) · [Cloud-Safe Mirrors](Import-Export-and-Backup#4-automatic-live-cloud-safe-mirrors)
 - **I want to connect an AI assistant** → [AI & Agents Setup](AI-and-Agents#2-quick-setup-in-3-steps) · [Agent Skill Reference](https://github.com/joyalsiby/FlowLedger/blob/main/agent-bridge/SKILL.md)
 
 ---
