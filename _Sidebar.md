@@ -1,7 +1,7 @@
 ### 📖 FlowLedger Docs
 
 - **[Home](Home)**
-- [Live Docs Website ↗](https://joyalsiby.github.io/FlowLedger/)
+- [Live Docs Website ↗](https://flowledger.joyalsiby.com/)
 
 **Start Here**
 - [Getting Started](Getting-Started)
